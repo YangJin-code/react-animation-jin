@@ -1,7 +1,7 @@
 import { Canvas, useFrame } from "@react-three/fiber"
 import { useRef, useEffect, useState } from "react"
 import { MeshDistortMaterial } from "@react-three/drei"
-const COLORS = ['#fa6bff', '#4dabf7', '#51cf66', '#fcc419']
+const COLORS = ['#ff6b6b', '#4dabf7', '#51cf66', '#fcc419']
 const SHAPES = [
     <torusKnotGeometry args={[1, 0.35, 128, 32]} />, // 꼬인 고리
     <sphereGeometry args={[1.5, 64, 64]} />, // 공: 반지름, 조각 수
